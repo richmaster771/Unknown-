@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Dear Asma Islam</title>
+    <!-- Google Fonts for Premium Look -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <!-- Confetti Animation Library -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            background: radial-gradient(circle at top, #2c0b2d 0%, #120416 100%);
+            color: #ffffff;
+            font-family: 'Poppins', sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            overflow-x: hidden;
+            padding: 40px 20px;
+            position: relative;
+        }
+
+        /* Floating Background Sparkles */
+        .glow-circle {
+            position: fixed;
+            width: 350px;
+            height: 350px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(212, 175, 55, 0.15) 0%, transparent 70%);
+            z-index: 0;
+            pointer-events: none;
+            animation: floatGlow 8s infinite alternate ease-in-out;
+        }
+
+        .glow-1 { top: -100px; left: -100px; }
+        .glow-2 { bottom: -100px; right: -100px; animation-delay: 4s; }
+
+        @keyframes floatGlow {
+            0% { transform: translate(0, 0) scale(1); }
+            100% { transform: translate(40px, 40px) scale(1.2); }
+        }
+
+        /* Main Card Container */
+        .container {
+            position: relative;
+            z-index: 1;
+            max-width: 850px;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.04);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            border: 1px solid rgba(212, 175, 55, 0.35);
+            border-radius: 28px;
+            padding: 60px 40px;
+            text-align: center;
+            box-shadow: 0 25px 60px rgba(0, 0, 0, 0.6), inset 0 0 20px rgba(212, 175, 55, 0.1);
+            animation: fadeInUp 1.2s ease-out;
+        }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(40px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 8px 22px;
+            border: 1px solid #d4af37;
+            border-radius: 50px;
+            color: #f3e5ab;
+            font-size: 0.9rem;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 25px;
+            background: rgba(212, 175, 55, 0.1);
+        }
+
+        h1.happy-text {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.8rem;
+            background: linear-gradient(90deg, #bf953f, #fcf6ba, #b38728, #fbf5b7, #aa771c);
+            background-size: 200% auto;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: shine 3s linear infinite;
+            margin-bottom: 10px;
+            line-height: 1.2;
+        }
+
+        @keyframes shine {
+            to { background-position: 200% center; }
+        }
+
+        h2.mom-name {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.6rem;
+            color: #ffffff;
+            margin-bottom: 25px;
+            font-weight: 600;
+            text-shadow: 0 4px 15px rgba(0,0,0,0.4);
+        }
+
+        .message-box {
+            max-width: 680px;
+            margin: 0 auto 35px auto;
+            font-size: 1.15rem;
+            line-height: 1.9;
+            color: #e6dce8;
+            font-weight: 300;
+        }
+
+        .highlight-date {
+            color: #fcf6ba;
+            font-weight: 600;
+            border-bottom: 1px dashed #d4af37;
+            padding-bottom: 2px;
+        }
+
+        /* Celebrate Button */
+        .celebrate-btn {
+            background: linear-gradient(135deg, #d4af37 0%, #aa771c 100%);
+            color: #1a061d;
+            border: none;
+            padding: 15px 38px;
+            font-size: 1.05rem;
+            font-weight: 600;
+            border-radius: 50px;
+            cursor: pointer;
+            box-shadow: 0 10px 25px rgba(212, 175, 55, 0.35);
+            transition: all 0.3s ease;
+            margin-bottom: 45px;
+            letter-spacing: 0.5px;
+        }
+
+        .celebrate-btn:hover {
+            transform: translateY(-3px) scale(1.03);
+            box-shadow: 0 15px 35px rgba(212, 175, 55, 0.55);
+        }
+
+        /* Gift Clue Section */
+        .gift-section {
+            margin-top: 20px;
+            padding: 35px;
+            background: rgba(0, 0, 0, 0.35);
+            border-radius: 22px;
+            border: 1px solid rgba(212, 175, 55, 0.3);
+        }
+
+        .gift-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            color: #fcf6ba;
+            margin-bottom: 8px;
+            letter-spacing: 1px;
+        }
+
+        .gift-year {
+            display: inline-block;
+            font-size: 1.1rem;
+            color: #d4af37;
+            font-weight: 600;
+            letter-spacing: 4px;
+            margin-bottom: 25px;
+            background: rgba(212, 175, 55, 0.12);
+            padding: 5px 18px;
+            border-radius: 8px;
+        }
+
+        /* Image Frame */
+        .image-wrapper {
+            position: relative;
+            max-width: 520px;
+            margin: 0 auto;
+            border-radius: 16px;
+            overflow: hidden;
+            border: 2px solid #d4af37;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.7);
+            background: #1c0820;
+            min-height: 280px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .image-wrapper img {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: transform 0.5s ease;
+        }
+
+        .image-wrapper:hover img {
+            transform: scale(1.03);
+        }
+
+        .image-caption {
+            margin-top: 18px;
+            font-size: 0.95rem;
+            color: #cbb8ce;
+            font-style: italic;
+        }
+
+        .footer {
+            margin-top: 40px;
+            font-size: 0.9rem;
+            color: #9e88a2;
+        }
+
+        /* Responsive Design for Mobile */
+        @media (max-width: 600px) {
+            .container { padding: 40px 20px; }
+            h1.happy-text { font-size: 2.5rem; }
+            h2.mom-name { font-size: 1.9rem; }
+            .gift-title { font-size: 1.5rem; }
+            .message-box { font-size: 1rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="glow-circle glow-1"></div>
+    <div class="glow-circle glow-2"></div>
+
+    <div class="container">
+        <div class="badge">✨ A Special Celebration ✨</div>
+        
+        <h1 class="happy-text">Happy Birthday</h1>
+        <h2 class="mom-name">Dear Asma Islam</h2>
+
+        <div class="message-box">
+            <p>
+                On <span class="highlight-date">March 23</span>, the world became a brighter, kinder, and more loving place because of you. 
+                Thank you for your endless love, warmth, and sacrifices every single day. 
+                May this year bring you boundless happiness, good health, and every blessing your heart desires.
+            </p>
+        </div>
+
+        <button class="celebrate-btn" onclick="launchConfetti()">🎉 Tap for Birthday Magic 🎉</button>
+
+        <!-- Gift Drawer Clue Section -->
+        <div class="gift-section">
+            <h3 class="gift-title">🎁 Your Gift Is In Here 🎁</h3>
+            <div class="gift-year">2027 EDITION</div>
+
+            <div class="image-wrapper">
+                <!-- নিচের src="drawer_gift_2027.jpg" এর জায়গায় আপনার ছবির নাম দিন -->
+                <img src="drawer_gift_2027.jpg" alt="Almirah Drawer Surprise - Your Gift Is In Here 2027" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                
+                <!-- ছবি আপলোড না করা পর্যন্ত এই লেখাটি দেখাবে -->
+                <div style="display:none; padding: 40px 20px; color: #d4af37;">
+                    <p style="font-size: 1.2rem; margin-bottom: 8px;">📸 Photo Placeholder</p>
+                    <p style="font-size: 0.9rem; color: #ccc;">Upload your drawer photo named <br><strong>drawer_gift_2027.jpg</strong></p>
+                </div>
+            </div>
+
+            <p class="image-caption">
+                "Open the drawer shown above to unlock your special 2027 surprise! With endless love."
+            </p>
+        </div>
+
+        <div class="footer">
+            Made with ❤️ specially for Asma Islam
+        </div>
+    </div>
+
+    <script>
+        // Function to trigger premium golden & colorful confetti
+        function launchConfetti() {
+            var duration = 3 * 1000;
+            var end = Date.now() + duration;
+
+            (function frame() {
+                confetti({
+                    particleCount: 5,
+                    angle: 60,
+                    spread: 55,
+                    origin: { x: 0 },
+                    colors: ['#d4af37', '#fcf6ba', '#ff6b6b', '#ffffff']
+                });
+                confetti({
+                    particleCount: 5,
+                    angle: 120,
+                    spread: 55,
+                    origin: { x: 1 },
+                    colors: ['#d4af37', '#fcf6ba', '#ff6b6b', '#ffffff']
+                });
+
+                if (Date.now() < end) {
+                    requestAnimationFrame(frame);
+                }
+            }());
+        }
+
+        // Automatically launch confetti when the page opens
+        window.onload = function() {
+            setTimeout(launchConfetti, 500);
+        };
+    </script>
+
+</body>
+  </html>
+  
