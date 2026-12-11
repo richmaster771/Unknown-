@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Happy Birthday Dear Asma Islam</title>
     <!-- Google Fonts for Premium Look -->
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
     <!-- Confetti Animation Library -->
     <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
     
@@ -203,15 +203,43 @@
             transform: scale(1.03);
         }
 
-        .image-caption {
-            margin-top: 18px;
-            font-size: 0.95rem;
-            color: #cbb8ce;
-            font-style: italic;
+        .cabinet-instruction {
+            margin-top: 22px;
+            padding: 18px 22px;
+            background: rgba(212, 175, 55, 0.08);
+            border-left: 4px solid #d4af37;
+            border-radius: 10px;
+            text-align: left;
+            color: #f5ecf7;
+            font-size: 1.02rem;
+            line-height: 1.7;
+        }
+
+        .cabinet-instruction strong {
+            color: #fcf6ba;
+            font-size: 1.12rem;
+            display: block;
+            margin-bottom: 4px;
+        }
+
+        .love-banner {
+            margin-top: 35px;
+            padding: 20px;
+            border-radius: 16px;
+            background: linear-gradient(135deg, rgba(212, 175, 55, 0.16), rgba(255, 107, 107, 0.12));
+            border: 1px solid rgba(252, 246, 186, 0.4);
+        }
+
+        .love-banner p {
+            font-size: 1.25rem;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            color: #fcf6ba;
+            text-transform: uppercase;
         }
 
         .footer {
-            margin-top: 40px;
+            margin-top: 35px;
             font-size: 0.9rem;
             color: #9e88a2;
         }
@@ -223,6 +251,7 @@
             h2.mom-name { font-size: 1.9rem; }
             .gift-title { font-size: 1.5rem; }
             .message-box { font-size: 1rem; }
+            .love-banner p { font-size: 1rem; }
         }
     </style>
 </head>
@@ -247,29 +276,33 @@
 
         <button class="celebrate-btn" onclick="launchConfetti()">🎉 Tap for Birthday Magic 🎉</button>
 
-        <!-- Gift Drawer Clue Section -->
+        <!-- Gift Cabinet Clue Section -->
         <div class="gift-section">
             <h3 class="gift-title">🎁 Your Gift Is In Here 🎁</h3>
             <div class="gift-year">2027 EDITION</div>
 
             <div class="image-wrapper">
-                <!-- নিচের src="drawer_gift_2027.jpg" এর জায়গায় আপনার ছবির নাম দিন -->
-                <img src="drawer_gift_2027.jpg" alt="Almirah Drawer Surprise - Your Gift Is In Here 2027" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                <img src="IMG_20261211_191731.jpg" alt="Cabinet Surprise - Your Gift Is In Here 2027" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
                 
                 <!-- ছবি আপলোড না করা পর্যন্ত এই লেখাটি দেখাবে -->
                 <div style="display:none; padding: 40px 20px; color: #d4af37;">
                     <p style="font-size: 1.2rem; margin-bottom: 8px;">📸 Photo Placeholder</p>
-                    <p style="font-size: 0.9rem; color: #ccc;">Upload your drawer photo named <br><strong>drawer_gift_2027.jpg</strong></p>
+                    <p style="font-size: 0.9rem; color: #ccc;">Upload your cabinet photo named <br><strong>IMG_20261211_191731.jpg</strong></p>
                 </div>
             </div>
 
-            <p class="image-caption">
-                "Open the drawer shown above to unlock your special 2027 surprise! With endless love."
-            </p>
+            <div class="cabinet-instruction">
+                <strong>🚪 Open The Cabinet!</strong>
+                Look closely at the cabinet shown in the photo above—this is not just a picture, it's your clue! Go ahead and open the cabinet to find your special gift waiting inside for 2027.
+            </div>
+        </div>
+
+        <div class="love-banner">
+            <p>❤️ I LOVE YOU MOM, MADE BY JIHAD ❤️</p>
         </div>
 
         <div class="footer">
-            Made with ❤️ specially for Asma Islam
+            Crafted with endless love for Asma Islam
         </div>
     </div>
 
@@ -308,5 +341,4 @@
     </script>
 
 </body>
-  </html>
-  
+</html>
